@@ -1,0 +1,19 @@
+{
+  "id": "leafhoods-qol-tweaks",
+  "title": "Leafhood's QOL tweaks",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "author":"Leafhood",
+  "description": "Quality of life utilities for PF2e",
+  "esmodules": ["leafhoods_qol_tweaks.js"],
+  "styles": ["styles/module.css"],
+  "relationships": {
+    "systems": [{ "id": "pf2e", "version": "7.9.1" }]
+  }
+}

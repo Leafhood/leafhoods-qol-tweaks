@@ -1,0 +1,11 @@
+.pf2e.character.sheet .inventory-list .item-name h4 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.item-inventory-stats {
+    white-space: nowrap;
+    font-weight: normal;
+    font-style: italic;
+}
